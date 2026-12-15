@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pia Guillen — Portfolio</title>
+<meta name="description" content="Portfolio of Pia Paula Guillen: web developer, game developer and designer based in Silang, Cavite, Philippines.">
+<meta name="theme-color" content="#07060a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Sora:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="wrap nav">
+    <a href="#top" class="logo"><span class="star">✦</span> Pia Guillen</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Work</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+      <li><a href="#contact" class="btn btn-sm">Get in touch</a></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="glow g1"></div>
+      <div class="glow g2"></div>
+      <div class="grid-floor"></div>
+    </div>
+    <div class="wrap hero-body">
+      <p class="hero-role"><span class="prompt">&gt;</span> <span id="roleText">Developer &amp; Designer</span><span class="caret"></span></p>
+      <h1 class="hero-title">
+        <span class="line">PIA</span>
+        <span class="line glitch" data-text="GUILLEN">GUILLEN</span>
+      </h1>
+      <p class="hero-sub">Welcome to my portfolio! Take a look around and explore my work.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#projects">View my work</a>
+        <a class="btn btn-ghost" href="resume.pdf" target="_blank" rel="noopener">Open resume</a>
+      </div>
+      <div class="hero-meta">
+        <a href="mailto:piapaulag@gmail.com"><b>email</b> piapaulag@gmail.com</a>
+        <a href="tel:+639468784332"><b>tel</b> (0946) 878 4332</a>
+        <a href="https://github.com/hiromiaki" target="_blank" rel="noopener"><b>github</b> hiromiaki</a>
+        <span><b>loc</b> Silang, Cavite, PH</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <!-- draggable ID card on a lanyard (physics in script.js) -->
+      <div class="photo-wrap id-stage reveal" id="idStage">
+        <svg class="id-strap" id="idStrap" aria-hidden="true">
+          <g><path class="strap-edge"/><path class="strap-base"/><path class="strap-stitch"/></g>
+          <g><path class="strap-edge"/><path class="strap-base"/><path class="strap-stitch"/></g>
+        </svg>
+        <div class="id-anchor" aria-hidden="true"></div>
+        <div class="id-anchor" aria-hidden="true"></div>
+
+        <div class="id-card" id="idCard" tabindex="0" role="group" aria-label="Pia Guillen's ID card. Drag it, or use the arrow keys, to make it swing.">
+          <div class="id-clip" aria-hidden="true"></div>
+          <div class="id-photo hud">
+            <img src="images/pfp.png" alt="Pia Guillen in graduation cap and gown" draggable="false">
+          </div>
+          <div class="id-body">
+            <div class="id-name">Pia Paula Guillen</div>
+            <div class="id-role">Developer &amp; Designer</div>
+            <dl class="id-data">
+              <div><dt>Degree</dt><dd>BS Computer Science</dd></div>
+              <div><dt>Honors</dt><dd>Cum Laude</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <h2 class="section-title">Hello,<br>I'm Pia!</h2>
+        <p class="about-text">
+           I'm a Computer Science graduate with a passion for technology, software development, and continuous learning. I enjoy creating practical solutions through web development, database management, desktop applications, and game development. With experience in developing academic projects and working as a Game Developer Intern, I'm eager to apply my technical skills, explore new technologies, and contribute to meaningful projects. I value teamwork, adaptability, and problem-solving in every opportunity I take on.
+        </p>
+        <a class="pill-link" href="https://mail.google.com/mail/?view=cm&fs=1&to=piapaulag@gmail.com" target="_blank" rel="noopener">
+          ✉ piapaulag@gmail.com
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION + EXPERIENCE ================= -->
+  <section class="journey" id="journey">
+    <div class="wrap two-col">
+
+      <div class="reveal">
+        <h2 class="col-title">Education</h2>
+        <div class="tl">
+          <div class="tl-item">
+            <div class="tl-year">2022–2026</div>
+            <div class="tl-title">Cavite State University — Silang Campus</div>
+            <div class="tl-sub">Bachelor of Science in Computer Science</div>
+            <div class="tl-org">Academic Achievements</div>
+            <div class="tl-sub" style="font-weight: bold;">Cum Laude Graduate</div>
+            <div class="tl-sub">Dean's List Awardee - 5 Semesters</div>
+            <div class="tl-sub">CARSIGMA Scholarship Recipient</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-year">2020–2022</div>
+            <div class="tl-title">Bulihan Integrated National High School</div>
+            <div class="tl-sub">Science, Technology, Engineering, and Mathematics</div>
+            <div class="tl-sub">High Honor Awardee</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <h2 class="col-title">Experience</h2>
+        <div class="tl">
+          <div class="tl-item">
+            <div class="tl-year">July 2025 - August 2025</div>
+            <div class="tl-title">Game Developer Intern</div>
+            <div class="tl-org">GoCrayons Digital Inc.</div>
+            <div class="tl-sub">Developed game features and user interface elements using Godot Engine and GDScript. Collaborated with the team on gameplay improvements, storyline development, and overall game direction.</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-year">March 2022 – April 2024</div>
+            <div class="tl-title">Online Shop Owner / E-commerce Seller</div>
+            <div class="tl-org">Self-Managed</div>
+            <div class="tl-sub">Managed an online store, handling product listings, order processing, inventory management, and customer inquiries. Promoted products through digital platforms and managed daily store operations.</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= SKILLS: BUBBLE PLAYGROUND ================= -->
+  <section class="skills" id="skills">
+    <div class="wrap">
+      <div class="skills-head reveal">
+        <h2 class="section-title">Languages, Tools<br>&amp; Frameworks</h2>
+        <div class="arena-legend">
+          <span class="lg lang"><i></i>Languages</span>
+          <span class="lg tool"><i></i>Tools &amp; Frameworks</span>
+        </div>
+      </div>
+
+      <div class="arena reveal" id="bubbleArena" aria-hidden="true"></div>
+
+      <ul class="sr-only">
+        <li>Languages: Java, C#, PHP, JavaScript, GDScript, SQL, HTML, CSS</li>
+        <li>Tools and frameworks: CodeIgniter 4, .NET Framework, Godot Engine, Blender, MySQL, VS Code, GitHub, XAMPP, Apache NetBeans, Figma, Canva</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= SOFT SKILLS / LANGUAGE / BUILD ================= -->
+  <section class="strengths">
+    <div class="wrap two-col">
+
+      <div class="reveal">
+        <h2 class="col-title">Soft skills</h2>
+        <div class="soft-list">
+          <div class="soft-row">
+            <div class="diamond"></div>
+            <div>
+              <div class="soft-title">Teamwork &amp; Communication</div>
+              <div class="soft-sub">Able to collaborate with others, share ideas, and contribute to team projects.</div>
+            </div>
+          </div>
+          <div class="soft-row">
+            <div class="diamond"></div>
+            <div>
+              <div class="soft-title">Adaptability &amp; Continuous Learning</div>
+              <div class="soft-sub">Willing to learn new technologies, adjust to changes, and take on new challenges.</div>
+            </div>
+          </div>
+          <div class="soft-row">
+            <div class="diamond"></div>
+            <div>
+              <div class="soft-title">Problem-Solving &amp; Critical Thinking</div>
+              <div class="soft-sub">Capable of analyzing problems and finding practical solutions.</div>
+            </div>
+          </div>
+          <div class="soft-row">
+            <div class="diamond"></div>
+            <div>
+              <div class="soft-title">Time Management &amp; Organization</div>
+              <div class="soft-sub">Able to prioritize tasks and manage responsibilities efficiently.</div>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="col-title lang-title">Languages</h2>
+        <div class="lang-row">
+          <span class="lang-pill">Filipino</span>
+          <span class="lang-pill">English</span>
+        </div>
+      </div>
+
+      
+<div class="reveal">
+  <h2 class="col-title">Areas of Interest</h2>
+  <div class="build-grid">
+    <div class="build-item">
+      <div class="icon-circle">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="16 18 22 12 16 6"/>
+          <polyline points="8 6 2 12 8 18"/>
+        </svg>
+      </div>
+      Web Development
+    </div>
+
+    <div class="build-item">
+      <div class="icon-circle">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="4" y="2" width="16" height="20" rx="2"/>
+          <path d="M8 6h8M8 18h.01"/>
+        </svg>
+      </div>
+      UI/UX Design
+    </div>
+
+    <div class="build-item">
+      <div class="icon-circle">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="2" y="6" width="20" height="12" rx="6"/>
+          <circle cx="8" cy="12" r="1.5" fill="currentColor"/>
+          <circle cx="16" cy="12" r="1.5" fill="currentColor"/>
+        </svg>
+      </div>
+      Game Development
+    </div>
+
+    <div class="build-item">
+      <div class="icon-circle">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <ellipse cx="12" cy="5" rx="8" ry="3"/>
+          <path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/>
+          <path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>
+        </svg>
+      </div>
+      Database Management
+    </div>
+
+    <div class="build-item">
+      <div class="icon-circle">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="3" y="4" width="18" height="13" rx="2"/>
+          <path d="M8 21h8M12 17v4M7 9h10M7 12h6"/>
+        </svg>
+      </div>
+      Desktop Application Development
+    </div>
+
+    <div class="build-item">
+      <div class="icon-circle">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2 3 7v10l9 5 9-5V7z"/>
+          <path d="M3 7l9 5 9-5M12 12v10"/>
+        </svg>
+      </div>
+      3D Modeling
+    </div>
+  </div>
+</div>
+
+
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section class="projects" id="projects">
+    <div class="wrap">
+      <h2 class="section-title reveal">Academic Projects</h2>
+
+      <div class="project-card reveal">
+         <div class="project-media hud">
+          <span class="project-tag">Desktop Application</span>
+          <div class="media-placeholder">
+            <div class="play-ring">▶</div>
+            <span>drop framework.mp4 into /videos</span>
+          </div>
+          <video autoplay muted loop playsinline>
+            <source src="videos/framework.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="project-copy">
+          <h3>Water Refilling Station Management System</h3>
+          <p>A desktop-based management application designed to streamline the daily operations of a water refilling station. It manages customer orders, inventory, supplier records, sales transactions, and employee information in one centralized system.</p>
+          <div class="stack-row">
+            <span>C#</span><span>.NET Framework</span><span>SQL Database</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reverse reveal">
+        <div class="project-media hud">
+          <span class="project-tag">Web-Based System</span>
+          <img src="images/parkease.jpg" alt="Inventory Management System preview">
+        </div>
+        <div class="project-copy">
+          <h3>ParkEase - Amusement Park Management System</h3>
+          <p>A web-based management system developed for an amusement park, providing separate interfaces for administrators and customers. It helps manage park operations, user accounts, and related services while providing an accessible platform for customers.</p>
+          <div class="stack-row">
+            <span>CodeIgniter 4</span><span>PHP</span><span>JavaScript</span><span>HTML/CSS</span><span>MySQL</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+         <div class="project-media hud">
+          <span class="project-tag">Web-Based System</span>
+          <div class="media-placeholder">
+            <div class="play-ring">▶</div>
+            <span>drop framework.mp4 into /videos</span>
+          </div>
+          <video autoplay muted loop playsinline>
+            <source src="videos/e-commerce.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="project-copy">
+          <h3>E-Commerce Website</h3>
+          <p>A web-based e-commerce platform for showcasing and selling handmade crochet products. It features a product catalog and an organized shopping interface, allowing customers to buy and browse and explore available products.</p>
+          <div class="stack-row">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-group-heading reveal">
+        <h2 class="section-title">Game Development Projects</h2>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-media hud">
+          <span class="project-tag">2D Platformer</span>
+          <div class="media-placeholder">
+            <div class="play-ring">▶</div>
+            <span>drop game3.mp4 into /videos</span>
+          </div>
+          <video autoplay muted loop playsinline>
+            <source src="videos/game3.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="project-copy">
+          <h3>Bit Bouncer - 2D Platformer Adventure</h3>
+          <p>A 2D side-scrolling platformer featuring classic platform game mechanics, including character movement, jumping, double jumps, enemy encounters, and collectible items. Players navigate through obstacles, avoid enemies, and progress through levels while earning points.</p>
+          <div class="stack-row">
+            <span>Godot Engine</span><span>GDScript</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reverse reveal">
+        <div class="project-media hud">
+          <span class="project-tag">Top-Down Shooter</span>
+          <div class="media-placeholder">
+            <div class="play-ring">▶</div>
+            <span>drop game1.mp4 into /videos</span>
+          </div>
+          <video autoplay muted loop playsinline>
+            <source src="videos/game1.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="project-copy">
+          <h3>Dungeon Survival - Top-Down Shooter Game</h3>
+          <p>A top-down survival shooter where players fight against waves of incoming enemies while managing their health, ammunition, and resources. The game features enemy spawning, shooting mechanics, a health system, a dash ability, and an in-game shop for purchasing upgrades.</p>
+          <div class="stack-row">
+            <span>Godot Engine</span><span>GDScript</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===================== 3D MODELING (BLENDER) =====================
+           Two empty slots, ready for your Blender projects.
+           To fill one in:
+             1. Delete the <div class="media-placeholder">…</div> inside it.
+             2. Put your render in its place, either an image:
+                  <img src="images/blender-1.jpg" alt="Short description">
+                or a looping video (put the file in /videos):
+                  <video autoplay muted loop playsinline><source src="videos/blender-1.mp4" type="video/mp4"></video>
+             3. Change the title, description and stack chips.
+             4. Remove the class "is-placeholder" from the project-card.
+           ================================================================ -->
+      <div class="project-group-heading reveal">
+        <h2 class="section-title">3D Modeling Projects</h2>
+      </div>
+
+      <!-- BLENDER PROJECT 1 -->
+      <div class="project-card reveal">
+        <div class="project-media hud">
+          <span class="project-tag">3D model</span>
+          <div class="media-placeholder">
+            <video autoplay muted loop playsinline><source src="videos/faceblender.mp4" type="video/mp4"></video>
+          </div>
+        </div>
+        <div class="project-copy">
+          <h3>Stylized 3D Character Head</h3>
+          <p>A stylized 3D character head modeled using Blender, featuring exaggerated facial proportions, expressive eyes, detailed ears, and a unique hairstyle. This project focuses on character modeling, shaping facial features, and applying materials to achieve a playful and cartoon-inspired appearance.</p>
+          <div class="stack-row">
+            <span>Blender</span><span>3D Modeling</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- BLENDER PROJECT 2 -->
+      <div class="project-card reverse reveal">
+        <div class="project-media hud">
+          <span class="project-tag">3D model</span>
+          <div class="media-placeholder">
+            <video autoplay muted loop playsinline><source src="videos/jeepblender.mp4" type="video/mp4"></video>
+          </div>
+        </div>
+        <div class="project-copy">
+          <h3>3D Filipino Jeepney Model</h3>
+          <p>A 3D model of a traditional Filipino jeepney created using Blender, inspired by one of the Philippines' most iconic modes of public transportation. The project focuses on modeling the jeepney's distinctive design, including its colorful exterior, detailed wheels, front grille, roof, and passenger seating area. It showcases 3D modeling skills through object creation, detailing, and material application.</p>
+          <div class="stack-row">
+            <span>Blender</span><span>3D Modeling</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="projects-note"><em>Please note that this section features a curated selection of my work.
+        Additional personal and collaborative projects are omitted due to incomplete
+        documentation or confidentiality considerations.</em></p>
+    </div>
+  </section>
+
+  <!-- ================= CERTIFICATIONS ================= -->
+  <section class="certs" id="certifications">
+    <div class="wrap">
+      <h2 class="section-title reveal">Certifications</h2>
+
+      <!-- ===================== CERTIFICATIONS =====================
+           Three empty slots. To fill one in:
+             1. Replace the <div class="cert-thumb">…</div> contents with your certificate image:
+                  <img src="images/cert-1.jpg" alt="Certificate title">
+             2. Change the title and the issuer · year line.
+             3. Optional: set the link href to your credential URL, or delete the link.
+             4. Remove the class "is-placeholder".
+           To add more, copy a whole <article class="cert-card">…</article> block.
+           ========================================================== -->
+      <div class="cert-grid">
+
+        <article class="cert-card reveal">
+          <img src="images/certification-OSB.png" alt="Operating Systems Basics Certificate">
+
+          <div class="cert-info">
+            <h3>Operating Systems Basics</h3>
+              <p class="cert-meta">Cisco Networking Academy · 2026</p>
+               <a href="#" class="cert-link"
+                onclick="openCertificate(event, 'images/certification-OSB.png')">
+                View
+              </a>
+          </div>
+        </article>
+
+        <div id="certificateModal" class="certificate-modal">
+          <span class="close-modal" onclick="closeCertificate()">&times;</span>
+            <img id="certificateImage" src="" alt="Certificate">
+        </div>
+
+        <article class="cert-card reveal">
+          <img src="images/cert-2.png" alt="Data Science Essentials with Python Certificate">
+
+          <div class="cert-info">
+            <h3>Data Science Essentials with Python</h3>
+              <p class="cert-meta">Cisco Networking Academy · 2026</p>
+               <a href="#" class="cert-link"
+                onclick="openCertificate(event, 'images/cert-2.png')">
+                View
+              </a>
+          </div>
+        </article>
+
+        <div id="certificateModal" class="certificate-modal">
+          <span class="close-modal" onclick="closeCertificate()">&times;</span>
+            <img id="certificateImage" src="" alt="Certificate">
+        </div>
+
+        <article class="cert-card reveal">
+          <img src="images/cert-3.png" alt="Business Analysis & Process Management">
+
+          <div class="cert-info">
+            <h3>Business Analysis & Process Management</h3>
+              <p class="cert-meta">Coursera · 2026</p>
+               <a href="#" class="cert-link"
+                onclick="openCertificate(event, 'images/cert-3.png')">
+                View
+              </a>
+          </div>
+        </article>
+
+        <div id="certificateModal" class="certificate-modal">
+          <span class="close-modal" onclick="closeCertificate()">&times;</span>
+            <img id="certificateImage" src="" alt="Certificate">
+        </div>
+
+        <article class="cert-card reveal">
+          <img src="images/cert-4.png" alt="Business Analysis & Process Management">
+
+          <div class="cert-info">
+            <h3>FSH-PH Publications</h3>
+              <p class="cert-meta">FSH Publication · 2026</p>
+               <a href="#" class="cert-link"
+                onclick="openCertificate(event, 'images/cert-4.png')">
+                View
+              </a>
+          </div>
+        </article>
+
+        <div id="certificateModal" class="certificate-modal">
+          <span class="close-modal" onclick="closeCertificate()">&times;</span>
+            <img id="certificateImage" src="" alt="Certificate">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="contact-final" id="contact">
+    <div class="wrap">
+      <h2>Let's build something<br>together.</h2>
+      <div class="contact-final-actions">
+        <a class="btn" href="https://mail.google.com/mail/?view=cm&fs=1&to=piapaulag@gmail.com&su=Let%27s%20build%20something%20together&body=Hi%20Pia%2C%0A%0A" target="_blank" rel="noopener">Email me</a>
+        <a class="btn btn-ghost" href="tel:+639468784332">Call or text</a>
+      </div>
+      <div class="contact-final-grid">
+        <div><span class="label">email</span><a href="mailto:piapaulag@gmail.com">piapaulag@gmail.com</a></div>
+        <div><span class="label">phone</span><a href="tel:+639468784332">(0946) 878 4332</a></div>
+        <div><span class="label">location</span><span>Silang, Cavite, Philippines</span></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>© 2026 Pia Paula Guillen — built with HTML, CSS &amp; JavaScript</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
